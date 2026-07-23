@@ -1,0 +1,18 @@
+site_name: My Docs
+theme:
+  name: material
+  language: zh  
+  palette:
+    - scheme: default 
+      toggle:
+        icon: material/brightness-7
+        name: 切换至暗色模式
+    - scheme: slate 
+      toggle:
+        icon: material/brightness-4
+        name: 
+  features:
+    - navigation.tabs   
+    - navigation.sections 
+    - toc.follow         
+  
