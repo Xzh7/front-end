@@ -1,0 +1,906 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../INFO/">
+      
+      
+        <link rel="next" href="../TERMINOLOGY/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>样式规范 - 《动手学深度学习》</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="《动手学深度学习》" class="md-header__button md-logo" aria-label="《动手学深度学习》" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            《动手学深度学习》
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              样式规范
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="《动手学深度学习》" class="md-nav__button md-logo" aria-label="《动手学深度学习》" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    《动手学深度学习》
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../INFO/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    信息介绍
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../README.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    项目说明
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    样式规范
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    样式规范
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        文本
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数学
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        图片
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        代码
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        超链接
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        英翻汉的常见问题
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../TERMINOLOGY/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    术语表
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        文本
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数学
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        图片
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        代码
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        超链接
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        英翻汉的常见问题
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">样式规范</h1>
+<h2 id="_2">文本</h2>
+<ul>
+<li>章节<ul>
+<li>每章开头对全章做介绍</li>
+<li>结构标题一致<ul>
+<li>小结</li>
+<li>练习</li>
+<li>扫码直达讨论区</li>
+<li>参考文献（如有）</li>
+</ul>
+</li>
+<li>引用<ul>
+<li>在每节结尾处引用</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>字符串<ul>
+<li>使用中文双引号</li>
+</ul>
+</li>
+<li>符号描述<ul>
+<li>时刻t（不是t时刻）</li>
+<li>形状使用英文标点<ul>
+<li>(10, 20) 不是 （10，20）</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>空格：<ul>
+<li>文本中中文和英文、数字、数学公式、特殊字体等之间不要加空格</li>
+<li>非行首的<code>:numref:</code>、<code>:cite:</code>等前留有一个英文空格（否则网页不渲染）</li>
+<li>代码注释同上</li>
+</ul>
+</li>
+<li>人称<ul>
+<li>第一人称 → 我们</li>
+<li>第二人称 → 读者、你、大家</li>
+</ul>
+</li>
+<li>工具或部件<ul>
+<li>Gluon, MXNet, NumPy, spaCy, ResNet-18, Fashion-MNIST, matplotlib<ul>
+<li>这些都作为词，不要带重音符</li>
+</ul>
+</li>
+<li><code>backward</code>函数<ul>
+<li>不是“<code>backward()</code>函数” （不要带括号）</li>
+</ul>
+</li>
+<li><code>for</code>循环</li>
+</ul>
+</li>
+<li>术语<ul>
+<li>统一使用<ul>
+<li>函数（非方法）</li>
+<li>实例（非对象）</li>
+<li>区分：超参数和参数</li>
+<li>区分：小批量随机梯度下降和随机梯度下降</li>
+<li>权重、偏差、标签</li>
+<li>模型训练、模型预测（推断）</li>
+<li>训练数据集、验证数据集、测试数据集</li>
+</ul>
+</li>
+<li>中文优先于英文<ul>
+<li>首次出现，注明原英文术语<ul>
+<li>无须加粗</li>
+<li>无须加引号</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>中英文对照统一标准<ul>
+<li>https://github.com/mli/gluon-tutorials-zh/blob/master/README.md</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="_3">数学</h2>
+<ul>
+<li>数学符号样式一致<ul>
+<li>https://github.com/goodfeli/dlbook_notation/blob/master/notation_example.pdf</li>
+</ul>
+</li>
+<li>书本页宽限制<ul>
+<li>每行长度</li>
+</ul>
+</li>
+<li>引用<ul>
+<li>上式和下式</li>
+<li>以上N式，以下N式</li>
+</ul>
+</li>
+<li>公式末放英文标点<ul>
+<li>逗号：,</li>
+<li>句号：.</li>
+</ul>
+</li>
+<li>赋值符号<ul>
+<li>\leftarrow</li>
+</ul>
+</li>
+</ul>
+<h2 id="_4">图片</h2>
+<ul>
+<li>软件<ul>
+<li>使用OmniGraffle制图，以100%的大小导出pdf（infinite canvas），再使用pdf2svg转成svg</li>
+</ul>
+</li>
+<li>样式<ul>
+<li>格式：<ul>
+<li>svg</li>
+<li>png<ul>
+<li>export resolution: 144</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>大小：<ul>
+<li>横向：不超过400像素</li>
+<li>纵向：不超过200像素</li>
+</ul>
+</li>
+<li>粗细：<ul>
+<li>StickArrow</li>
+<li>1pt</li>
+<li>arrow head size: 50%</li>
+</ul>
+</li>
+<li>字体：<ul>
+<li>英文：STIXGeneral, 9pt（下标和上标：6pt）</li>
+<li>中文：PingFang SC, 9pt</li>
+</ul>
+</li>
+<li>下标和上标中的数字和括号不要斜体</li>
+<li>颜色：<ul>
+<li>非填充深蓝色（与黑相近）：<ul>
+<li>5B7DAA</li>
+</ul>
+</li>
+<li>填充蓝色（与黑对比）<ul>
+<li>深：66BFFF</li>
+<li>淡：B2D9FF</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>版权<ul>
+<li>不使用网络图片</li>
+</ul>
+</li>
+<li>位置<ul>
+<li>两张图不可以较邻近<ul>
+<li>两张图拼一下</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>引用<ul>
+<li>手动引用（例如，图7.1）</li>
+</ul>
+</li>
+<li>matplotlib<ul>
+<li>大小</li>
+<li>分辨率</li>
+</ul>
+</li>
+</ul>
+<h2 id="_5">代码</h2>
+<ul>
+<li>使用utils.py封装多次使用函数<ul>
+<li>首次出现函数，书里给出函数实现</li>
+</ul>
+</li>
+<li>Python规范一致<ul>
+<li>PEP8<ul>
+<li>二元操作符换行：操作符和后一元一起换行 (https://www.python.org/dev/peps/pep-0008/#should-a-line-break-before-or-after-a-binary-operator)</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>将相邻赋值语句尽可能合并为同一行<ul>
+<li>如 num_epochs, lr = 5, 0.1</li>
+</ul>
+</li>
+<li>变量名一致<ul>
+<li>num_epochs<ul>
+<li>迭代周期</li>
+</ul>
+</li>
+<li>num_hiddens<ul>
+<li>隐藏单元个数</li>
+</ul>
+</li>
+<li>num_inputs<ul>
+<li>输入个数</li>
+</ul>
+</li>
+<li>num_outputs<ul>
+<li>输出个数</li>
+</ul>
+</li>
+<li>net<ul>
+<li>模型</li>
+</ul>
+</li>
+<li>lr<ul>
+<li>学习率</li>
+</ul>
+</li>
+<li>acc<ul>
+<li>准确率</li>
+</ul>
+</li>
+<li>迭代中<ul>
+<li>特征：X</li>
+<li>标签：y, y_hat 或 Y, Y_hat</li>
+<li>for X, y in data_iter</li>
+</ul>
+</li>
+<li>数据集：<ul>
+<li>特征：features或images</li>
+<li>标签：labels</li>
+<li>DataLoader实例：train_iter, test_iter, data_iter</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>注释<ul>
+<li>中文</li>
+<li>句末不加句号</li>
+</ul>
+</li>
+<li>书本页宽限制<ul>
+<li>每行不超过78字符<ul>
+<li>In [X]: 79字符不会自动换行（X = 1, ..., 9）</li>
+<li>In [XX]: 78字符不会自动换行（XX = 10, 11, ..., 99）</li>
+</ul>
+</li>
+<li>打印结果自动换行</li>
+</ul>
+</li>
+<li>imports<ul>
+<li>import alphabetically</li>
+<li>from mxnet.gluon import data as gdata, loss as gloss, nn, utils as gutils</li>
+</ul>
+</li>
+<li>打印名称<ul>
+<li>epoch（从1开始计数）, lr, loss, train acc, time</li>
+<li>5行左右</li>
+</ul>
+</li>
+<li>打印变量<ul>
+<li>代码块最后一行尽量不用print()语句，例如<code>x, y</code>而不是<code>print('x:', x, 'y:', y)</code></li>
+</ul>
+</li>
+<li>字符串<ul>
+<li>使用单引号</li>
+</ul>
+</li>
+<li>其他<ul>
+<li>nd.f(x) → x.nd</li>
+<li>random_normal → random.normal</li>
+<li>multiple imports</li>
+<li>.1 → 1.0</li>
+<li>
+<ol>
+<li>→ 1.0</li>
+</ol>
+</li>
+<li>remove namescope</li>
+</ul>
+</li>
+</ul>
+<h2 id="_6">超链接</h2>
+<ul>
+<li>内链格式<ul>
+<li><a href="linear-reg.md">“线性回归”</a>一节</li>
+</ul>
+</li>
+<li>外链<ul>
+<li><a href="http:bla">层</a></li>
+<li>无须暴露URL</li>
+</ul>
+</li>
+</ul>
+<h2 id="_7">英翻汉的常见问题</h2>
+<ul>
+<li>遇到不确定的地方，可以翻阅中文版第一版的处理方法（即我们需要遵照的出版标准），以及查阅人工翻译 http://www.jukuu.com/</li>
+<li>建立中英文术语对照表，全书术语翻译要完全一致。</li>
+<li>语法要正确（如不能缺主语、谓语）、句子要通顺（硬翻不妥就意译）、不要漏内容。</li>
+<li>代码注释要翻译。注意：i) 每行不要超过78字符，注释末尾不用加句号。 ii) # 后要空一个半角字符（英文空格）。iii) 如果注释与代码同行，# 前要空两个半角字符（英文空格）。iv）保留注释中的``符号（为了表示代码部分，如变量名、函数名等）。v）注释中中文和英文之间不要空格。vi）贪婪换行：只有当一行注释抵到78字符时再换行。</li>
+<li>不要新加空行（这样会另起一个自然段）。</li>
+<li>术语要保留英文翻译。现在很多地方漏了英文翻译。格式：<em>术语</em>（terminology）</li>
+<li>正文和代码注释均使用中文标点。例如，中文括号要用全角括号（），不是英文半角()。例外：所有表示形状的括号和逗号（逗号后紧跟半角英文空格）用英文半角，例如“(批量大小, 词数)”而不是“（批量大小，词数）”</li>
+<li>英文在标题里或句首全部不要首字母大写（即便在标题的第一个词）。除非本身是首字母大写的术语</li>
+<li>不要客气。“您”-&gt;“你”，去掉“请”</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
