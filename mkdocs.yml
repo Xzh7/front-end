@@ -1,0 +1,12 @@
+site_name: 《动手学深度学习》
+
+# 导航配置（最重要部分）
+nav:
+  - 首页: index.md
+  - 信息介绍: INFO.md
+  - 项目说明: README.md
+  - 样式规范: STYLE_GUIDE.md
+  - 术语表: TERMINOLOGY.md
+
+theme:
+  name: material
